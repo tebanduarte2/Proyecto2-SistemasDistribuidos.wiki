@@ -37,4 +37,8 @@ El Dominio se configuro con el record DNS del Balanceador
 
 <img width="1361" height="747" alt="image" src="https://github.com/user-attachments/assets/5701d54a-741b-4d65-b477-8db28e53ae60" />
 
+# Instancias del Grupo de auto scaling
+
+<img width="1617" height="352" alt="image" src="https://github.com/user-attachments/assets/d36036bd-138e-4180-8f94-1109924fcdb4" />
+
 
