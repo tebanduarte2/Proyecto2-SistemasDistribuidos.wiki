@@ -1,6 +1,6 @@
 # Pagina desplegada en VM con dominio y SSH
 
-<img width="1859" height="860" alt="image" src="https://github.com/user-attachments/assets/dc9f1d6e-a37b-4cad-9440-6ddf3f1c13f0" />
+<img width="1859" height="600" alt="image" src="https://github.com/user-attachments/assets/dc9f1d6e-a37b-4cad-9440-6ddf3f1c13f0" />
 
 
 # Implementación 
