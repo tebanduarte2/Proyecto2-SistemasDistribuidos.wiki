@@ -73,3 +73,12 @@ networks:
 
 <img width="1364" height="407" alt="image" src="https://github.com/user-attachments/assets/79da7e36-623a-424d-a0d1-93c7695cb1e7" />
 
+## Container ejecutandose en la en VM de la app
+
+<img width="1487" height="73" alt="image" src="https://github.com/user-attachments/assets/7776b69e-068f-496a-9d93-59837d4dd7ed" />
+
+## Container ejecutandose en la VM de la DB 
+
+<img width="1384" height="75" alt="image" src="https://github.com/user-attachments/assets/69a30fdb-9151-4c68-98d5-29182aa093d5" />
+
+
