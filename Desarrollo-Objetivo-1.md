@@ -57,3 +57,19 @@ networks:
 
 
 ```
+## VM de la app
+
+<img width="1648" height="754" alt="image" src="https://github.com/user-attachments/assets/2ebca581-77fb-49c5-83d8-7214692589f2" />
+
+## Grupo de seguridad 
+
+<img width="1419" height="509" alt="image" src="https://github.com/user-attachments/assets/8a07ca54-42a9-43c5-8f17-dba671f754c2" />
+
+## VM de la DB
+
+<img width="1654" height="765" alt="image" src="https://github.com/user-attachments/assets/92b47e14-355b-4b91-8c29-7b6253e2982e" />
+
+## Grupo de seguridad
+
+<img width="1364" height="407" alt="image" src="https://github.com/user-attachments/assets/79da7e36-623a-424d-a0d1-93c7695cb1e7" />
+
